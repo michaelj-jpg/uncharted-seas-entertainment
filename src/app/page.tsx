@@ -72,14 +72,14 @@ export default function Home() {
             The Voices Behind the Seas
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-            {/* Amanda */}
+            {/* Siren */}
             <div className="flex flex-col items-center text-center group">
               <div className="w-48 h-48 rounded-full overflow-hidden mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative">
-                <Image src="/media/Manda05.jpg" alt="Amanda" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+                <Image src="/media/Manda05.jpg" alt="Siren" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
               </div>
-              <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">Amanda</h3>
+              <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">Siren</h3>
               <p className="text-xl text-white/80 font-cinzel leading-relaxed">
-                A lifelong local of Nahunta, Georgia, Amanda is a soprano singer whose styles stretch from Evanescence and Whitney Houston to Gretchen Wilson. Her lifelong love of music ultimately led to the creation of Uncharted Seas Entertainment.
+                A lifelong local of Nahunta, Georgia, Siren is a soprano singer whose styles stretch from Evanescence and Whitney Houston to Gretchen Wilson. Her lifelong love of music ultimately led to the creation of Uncharted Seas Entertainment.
               </p>
             </div>
             {/* Michael J */}
