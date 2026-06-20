@@ -73,40 +73,34 @@ export default function Home() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             {/* Siren */}
-            <div className="flex flex-row md:flex-col items-center md:items-center text-left md:text-center group bg-black/20 md:bg-transparent p-4 md:p-0 rounded-xl">
-              <div className="w-24 h-24 md:w-48 md:h-48 shrink-0 rounded-full overflow-hidden mr-6 md:mr-0 mb-0 md:mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative">
+            <div className="flex flex-col items-center text-center group">
+              <div className="w-48 h-48 rounded-full overflow-hidden mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative">
                 <Image src="/media/Manda05.jpg" alt="Siren" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
               </div>
-              <div>
-                <h3 className="text-2xl md:text-3xl font-lavishly text-white mb-2 md:mb-4 group-hover:text-amber-400 transition-colors">Siren</h3>
-                <p className="text-base md:text-xl text-white/80 font-cinzel leading-relaxed">
-                  A lifelong local of Nahunta, Georgia, Siren is a soprano singer whose styles stretch from Evanescence and Whitney Houston to Gretchen Wilson. Her lifelong love of music ultimately led to the creation of Uncharted Seas Entertainment.
-                </p>
-              </div>
+              <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">Siren</h3>
+              <p className="text-xl text-white/80 font-cinzel leading-relaxed">
+                A lifelong local of Nahunta, Georgia, Siren is a soprano singer whose styles stretch from Evanescence and Whitney Houston to Gretchen Wilson. Her lifelong love of music ultimately led to the creation of Uncharted Seas Entertainment.
+              </p>
             </div>
             {/* Michael J */}
-            <div className="flex flex-row md:flex-col items-center md:items-center text-left md:text-center group bg-black/20 md:bg-transparent p-4 md:p-0 rounded-xl">
-              <div className="w-24 h-24 md:w-48 md:h-48 shrink-0 rounded-full overflow-hidden mr-6 md:mr-0 mb-0 md:mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative">
+            <div className="flex flex-col items-center text-center group">
+              <div className="w-48 h-48 rounded-full overflow-hidden mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative">
                 <Image src="/media/michael-j.JPG" alt="Michael J" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover object-[center_75%]" />
               </div>
-              <div>
-                <h3 className="text-2xl md:text-3xl font-lavishly text-white mb-2 md:mb-4 group-hover:text-amber-400 transition-colors">Michael J</h3>
-                <p className="text-base md:text-xl text-white/80 font-cinzel leading-relaxed">
-                  A lifelong local of Brunswick, Georgia, Michael J is a high tenor vocalist whose range spans bands like Queen, Journey, and Rascal Flatts. He is an aspiring songwriter currently working on his own album of originals.
-                </p>
-              </div>
+              <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">Michael J</h3>
+              <p className="text-xl text-white/80 font-cinzel leading-relaxed">
+                A lifelong local of Brunswick, Georgia, Michael J is a high tenor vocalist whose range spans bands like Queen, Journey, and Rascal Flatts. He is an aspiring songwriter currently working on his own album of originals.
+              </p>
             </div>
             {/* The Duo */}
-            <div className="flex flex-row md:flex-col items-center md:items-center text-left md:text-center group bg-black/20 md:bg-transparent p-4 md:p-0 rounded-xl">
-              <div className="w-24 h-24 md:w-48 md:h-48 shrink-0 rounded-full overflow-hidden mr-6 md:mr-0 mb-0 md:mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative bg-black">
+            <div className="flex flex-col items-center text-center group">
+              <div className="w-48 h-48 rounded-full overflow-hidden mb-6 border-4 border-white/10 group-hover:border-siren-red transition-colors duration-500 relative bg-black">
                 <Image src="/media/promo.png" alt="The Duo" fill sizes="(max-width: 768px) 100vw, 50vw" className="object-contain" />
               </div>
-              <div>
-                <h3 className="text-2xl md:text-3xl font-lavishly text-white mb-2 md:mb-4 group-hover:text-amber-400 transition-colors">The Duo</h3>
-                <p className="text-base md:text-xl text-white/80 font-cinzel leading-relaxed">
-                  Meeting by chance at Randy KJ Coops Karaoke show, they discovered a shared love of music. They worked together to bring duets like "Don't You Wanna Stay," "Like I'm Gonna Lose You," and "Just Give Me A Reason" to audiences across southeast Georgia, forming the core of Uncharted Seas Entertainment.
-                </p>
-              </div>
+              <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">The Duo</h3>
+              <p className="text-xl text-white/80 font-cinzel leading-relaxed">
+                Meeting by chance at Randy KJ Coops Karaoke show, they discovered a shared love of music. They worked together to bring duets like "Don't You Wanna Stay," "Like I'm Gonna Lose You," and "Just Give Me A Reason" to audiences across southeast Georgia, forming the core of Uncharted Seas Entertainment.
+              </p>
             </div>
           </div>
         </div>
