@@ -79,7 +79,7 @@ export default function PhotographyPage() {
           </p>
           <div className="mt-8">
             <Link 
-              href="/booking" 
+              href="/booking?service=Photography%20Session" 
               className="inline-block px-10 py-4 bg-siren-red text-white text-lg font-serif font-bold tracking-wide rounded-sm shadow-[0_0_15px_rgba(239,68,68,0.5)] hover:bg-neon-green hover:text-deep-ocean hover:shadow-[0_0_20px_rgba(57,255,20,0.6)] transition-all duration-300 hover:scale-105"
             >
               Book a Photography Session

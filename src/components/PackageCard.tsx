@@ -9,6 +9,17 @@ export interface PackageCardProps {
 }
 
 export default function PackageCard({ title, description, features, priceNote, isAddOn }: PackageCardProps) {
+  let serviceParam = "Custom/Individual Services";
+  if (title.includes("Anchor")) serviceParam = "The Anchor";
+  else if (title.includes("Tropical Bash")) serviceParam = "The Tropical Bash";
+  else if (title.includes("First Mate")) serviceParam = "The First Mate";
+  else if (title.includes("Voyager")) serviceParam = "The Voyager";
+  else if (title.includes("Photography") || title.includes("Digital Horizon") || title.includes("Spotlight")) serviceParam = "Photography Session";
+  
+  if (isAddOn) {
+    serviceParam = "Custom/Individual Services"; // Default for add-ons unless specified otherwise
+  }
+
   return (
     <div className={`bg-black/60 backdrop-blur-md border ${isAddOn ? 'border-neon-green/50' : 'border-white/20'} rounded-lg p-6 md:p-8 flex flex-col h-full shadow-xl transition-transform hover:-translate-y-1`}>
       <h3 className={`text-4xl font-rouge drop-shadow-md mb-4 leading-tight ${isAddOn ? 'text-neon-green' : 'text-white'}`}>{title}</h3>
@@ -35,7 +46,7 @@ export default function PackageCard({ title, description, features, priceNote, i
       
       <div className="mt-auto pt-4 border-t border-white/20">
         <Link 
-          href="/booking" 
+          href={`/booking?service=${encodeURIComponent(serviceParam)}`}
           className="inline-block w-full text-center px-6 py-3 bg-siren-red text-white font-playfair font-bold tracking-wider rounded-sm hover:bg-neon-green hover:text-deep-ocean hover:shadow-[0_0_15px_rgba(57,255,20,0.6)] transition-all duration-300 hover:scale-105"
         >
           Book {isAddOn ? 'Add-On' : 'Package'}

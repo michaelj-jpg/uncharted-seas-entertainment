@@ -1,12 +1,23 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import { submitBooking } from "../actions/submitBooking";
 
-export default function BookingForm() {
+function BookingFormInner() {
+  const searchParams = useSearchParams();
+  const serviceParam = searchParams.get("service");
+
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
+  const [selectedService, setSelectedService] = useState("");
+
+  useEffect(() => {
+    if (serviceParam) {
+      setSelectedService(serviceParam);
+    }
+  }, [serviceParam]);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -131,6 +142,8 @@ export default function BookingForm() {
           id="serviceNeeded" 
           name="serviceNeeded" 
           required
+          value={selectedService}
+          onChange={(e) => setSelectedService(e.target.value)}
           className="bg-black/80 backdrop-blur-md border border-nautical-blue rounded px-4 py-3 text-white focus:outline-none focus:border-neon-green focus:shadow-[0_0_15px_rgba(57,255,20,0.3)] transition-all"
         >
           <option value="">Select a package...</option>
@@ -164,5 +177,13 @@ export default function BookingForm() {
       </button>
     </form>
     </>
+  );
+}
+
+export default function BookingForm() {
+  return (
+    <Suspense fallback={<div className="text-center text-white p-10">Loading form...</div>}>
+      <BookingFormInner />
+    </Suspense>
   );
 }

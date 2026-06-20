@@ -20,12 +20,6 @@ export default function ShowCard({ date, venue, location, time }: ShowCardProps)
           {location}
         </span>
       </div>
-      
-      <div className="mt-4 md:mt-0">
-        <button className="px-6 py-2 bg-transparent text-white border border-nautical-blue rounded hover:bg-nautical-blue hover:text-white transition-all duration-300 hover:scale-105 whitespace-nowrap font-serif font-medium">
-          View Details
-        </button>
-      </div>
     </div>
   );
 }
