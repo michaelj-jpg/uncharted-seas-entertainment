@@ -22,7 +22,7 @@ export default function LiveEventsPage() {
         loop
         muted
         playsInline
-        className="absolute inset-0 w-full h-full object-cover -z-10"
+        className="fixed top-0 left-0 w-full h-[100dvh] object-cover -z-10"
       />
       <div className="relative z-10 w-full max-w-5xl mx-auto bg-black/60 backdrop-blur-md border border-white/10 rounded-xl p-8 md:p-12 shadow-2xl">
         <div className="text-center mb-12 md:mb-16">

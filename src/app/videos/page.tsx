@@ -14,17 +14,11 @@ export default function VideosPage() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 w-full">
+        <div className="grid grid-cols-1 gap-8 md:gap-12 w-full">
           {/* Main video from embed code */}
           <VideoEmbed 
             videoUrl="https://www.youtube.com/embed/JkuywY7EnEQ?si=gDJ8gUA_o9W6Dguc" 
             title="Uncharted Seas Live Performance" 
-          />
-          
-          {/* Placeholder for a second video */}
-          <VideoEmbed 
-            youtubeId="JkuywY7EnEQ" 
-            title="Uncharted Seas Live Performance 2" 
           />
         </div>
       </div>

@@ -65,7 +65,7 @@ export default function PhotographyPage() {
         loop 
         muted 
         playsInline 
-        className="fixed top-0 left-0 w-screen h-screen object-cover -z-10" 
+        className="fixed top-0 left-0 w-full h-[100dvh] object-cover -z-10" 
       />
       
       <div className="bg-black/60 backdrop-blur-md border border-white/10 rounded-xl p-4 shadow-2xl max-w-5xl mx-auto md:p-12 space-y-8 text-[#EAD6B8] w-full">

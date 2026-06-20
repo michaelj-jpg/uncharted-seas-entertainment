@@ -9,7 +9,7 @@ export default function ServicesPage() {
         loop 
         muted 
         playsInline 
-        className="fixed top-0 left-0 w-screen h-screen object-cover -z-10"
+        className="fixed top-0 left-0 w-full h-[100dvh] object-cover -z-10"
       >
         <source src="/media/wedding-bg.mp4" type="video/mp4" />
       </video>
