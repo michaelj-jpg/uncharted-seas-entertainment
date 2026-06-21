@@ -99,7 +99,7 @@ export default function Home() {
               </div>
               <h3 className="text-3xl font-lavishly text-white mb-4 group-hover:text-amber-400 transition-colors">The Duo</h3>
               <p className="text-xl text-white/80 font-cinzel leading-relaxed">
-                Meeting by chance at Randy KJ Coops Karaoke show, they discovered a shared love of music. They worked together to bring duets like "Don't You Wanna Stay," "Like I'm Gonna Lose You," and "Just Give Me A Reason" to audiences across southeast Georgia, forming the core of Uncharted Seas Entertainment.
+                Meeting by chance at Randy 'KJ Coop' Cooper's Karaoke show, they discovered a shared love of music. They worked together to bring duets like "Don't You Wanna Stay," "Like I'm Gonna Lose You," and "Just Give Me A Reason" to audiences across southeast Georgia, forming the core of Uncharted Seas Entertainment.
               </p>
             </div>
           </div>
